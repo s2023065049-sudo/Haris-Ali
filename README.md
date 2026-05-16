@@ -1,17 +1,17 @@
-#  Hi, I'm Haris Ali
+# 👋 Hi, I'm Haris Ali
 
 🎓 Software Engineering Student  
 💻 Passionate about Programming & Problem Solving  
-🚀 Currently learning python,dganjo & AI,ML,NLP  
+🚀 Currently learning Python, Django & AI (ML, NLP)  
 📍 Pakistan  
 
 ---
 
 ## 🌟 About Me
-- 🔭 I’m currently working on improving my coding skills  
-- 🌱 Learning **Software Engineering concepts, Python, and AI**  
-- 🎯 Goal: Become a professional developer & build impactful projects  
-- ⚡ Fun fact: I love solving logical problems  
+- 🔭 I’m improving my coding skills  
+- 🌱 Learning **Software Engineering, Python, AI**  
+- 🎯 Goal: Become a professional developer  
+- ⚡ Love solving logical problems  
 
 ---
 
@@ -20,7 +20,7 @@
 ### 💻 Languages
 ![C++](https://img.shields.io/badge/C++-blue?style=for-the-badge&logo=c%2B%2B)
 ![Python](https://img.shields.io/badge/Python-yellow?style=for-the-badge&logo=python)
-![java](https://img.shields.io/badge/JavaScript-black?style=for-the-badge&logo=javascript)
+![JavaScript](https://img.shields.io/badge/JavaScript-black?style=for-the-badge&logo=javascript)
 
 ### 🌐 Web Development
 ![HTML](https://img.shields.io/badge/HTML-orange?style=for-the-badge&logo=html5)
@@ -34,7 +34,7 @@
 
 ## 📊 GitHub Stats
 
-![Haris's GitHub stats](https://github-readme-stats.vercel.app/api?username=harisali-tech&show_icons=true&theme=tokyonight)
+![Stats](https://github-readme-stats.vercel.app/api?username=harisali-tech&show_icons=true&theme=tokyonight)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=harisali-tech&layout=compact&theme=tokyonight)
 
@@ -42,27 +42,26 @@
 
 ## 🔥 GitHub Streak
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=harisali-tech&theme=tokyonight)
+![Streak](https://streak-stats.demolab.com/?user=harisali-tech&theme=tokyonight)
 
 ---
 
 ## 🚀 Featured Projects
-- 🔹 Project 1 (Add link later)
-- 🔹 Project 2
-- 🔹 Project 3
+- 🔹 Add your project links here  
+- 🔹 Example: Portfolio Website  
+- 🔹 Example: Python AI Project  
 
 ---
 
 ## 📫 Connect With Me
-
-- 💼 LinkedIn:  haris Ali
-- 📧 Email: ch_haaris1@icloud.com 
+- 💼 LinkedIn: https://linkedin.com/in/YOUR_USERNAME  
+- 📧 Email: ch_haaris1@icloud.com  
 
 ---
 
-## 🧠 Quote I Believe In
+## 🧠 Quote
 > "Consistency is more important than perfection."
 
 ---
 
-⭐ *Thanks for visiting my profile!*
+⭐ Thanks for visiting!
